@@ -1,0 +1,41 @@
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+venv/
+.env/
+env/
+.venv/
+!.env.*
+
+# Editor configs
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Git
+.git
+.gitignore
+
+# Docker files (optional if unused)
+Dockerfile.dev
+docker-compose.yml
+storage_creds.txt
+kafka-logs
+kafka.local.config.variables
+logs/
+docker/
+kafka_data/
+redis-data/
+.mypy_cache/
